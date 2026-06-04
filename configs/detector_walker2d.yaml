@@ -1,0 +1,24 @@
+env:
+  device: "auto"
+
+adg:
+  cond_dim: 20
+  embed_dim: 256
+  n_layers: 4
+  n_heads: 8
+  n_timesteps: 1000
+  k_a: 200
+  lambda_inv_a: 0.5
+  action_dyn_weight: 0.5
+  disc_score_weight: 0.2
+  forward_dyn_weight_a: 0.2
+  temporal_smoothness_weight: 0.0
+  use_pvalue_fusion: true
+  sensitivity_gate_weight: 0.3
+  sensitivity_delta: 0.05
+  sensitivity_temperature: 0.25
+  training:
+    lr: 0.00005
+    steps_per_epoch: 1000
+    detector_epochs: 60
+    batch_size: 256

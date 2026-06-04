@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drdf"
+version = "0.1.0"
+description = "Open-source core pipeline for offline RL dataset detection, filtering, repair, and audit."
+authors = [{ name = "DRDF authors" }]
+dependencies = [
+  "numpy",
+  "torch",
+  "PyYAML",
+  "tqdm",
+  "scipy",
+  "einops",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
